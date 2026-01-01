@@ -1,0 +1,7 @@
+{
+  "name": "LinguoFlow final- Traducteur Temps Réel",
+  "description": "Une application de traduction vocale bidirectionnelle utilisant Gemini Live API avec affichage inversé pour les conversations en face à face.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
